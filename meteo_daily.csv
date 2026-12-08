@@ -111,9 +111,9 @@ Fecha,TMAX,TMIN,Prec,TMEDIA,TMAX_Media_Ens,TMIN_Media_Ens,TMEDIA_Media_Ens,Prec_
 2026-04-20,16.8,10.0,15.75,13.105,,,,,,,,,,,,,,,,,,,,,11.105,SIGA_INTA_BALCARCE,Observado,Observado_estacion,,,,,2026-12-06T18:47:56+00:00
 2026-04-21,15.8,9.5,56.5,12.155,,,,,,,,,,,,,,,,,,,,,10.155,SIGA_INTA_BALCARCE,Observado,Observado_estacion,,,,,2026-12-06T18:47:56+00:00
 2026-04-22,17.7,13.0,0.0,15.35,,,,,,,,,,,,,,,,,,,,,13.35,SIGA_INTA_BALCARCE,Observado,Observado_estacion_TMEDIA_derivada,,,,,2026-12-06T18:47:56+00:00
-2026-04-23,22.2,8.7,0.0,14.9,,,,,,22.2,,,8.7,,,14.9,,,0.0,,,,,,12.9,ECMWF_IFS_HISTORICO,Provisional,Provisional_hasta_reemplazo_SIGA,1,-37.785587,-58.313232,126.0,2026-12-08T00:09:09+00:00
-2026-04-24,22.5,11.0,0.3,16.1,,,,,,22.5,,,11.0,,,16.1,,,0.3,,,,,,14.100000000000001,ECMWF_IFS_HISTORICO,Provisional,Provisional_hasta_reemplazo_SIGA,1,-37.785587,-58.313232,126.0,2026-12-08T00:09:09+00:00
-2026-04-25,17.2,10.6,0.1,13.6,,,,,,17.2,,,10.6,,,13.6,,,0.1,,,,,,11.6,ECMWF_IFS_HISTORICO,Provisional,Provisional_hasta_reemplazo_SIGA,1,-37.785587,-58.313232,126.0,2026-12-08T00:09:09+00:00
+2026-04-23,22.2,8.7,0.0,14.9,,,,,,22.2,,,8.7,,,14.9,,,0.0,,,,,,12.9,ECMWF_IFS_HISTORICO,Provisional,Provisional_hasta_reemplazo_SIGA,1,-37.785587,-58.313232,126.0,2026-12-08T22:14:48+00:00
+2026-04-24,22.5,11.0,0.3,16.1,,,,,,22.5,,,11.0,,,16.1,,,0.3,,,,,,14.100000000000001,ECMWF_IFS_HISTORICO,Provisional,Provisional_hasta_reemplazo_SIGA,1,-37.785587,-58.313232,126.0,2026-12-08T22:14:48+00:00
+2026-04-25,17.2,10.6,0.1,13.6,,,,,,17.2,,,10.6,,,13.6,,,0.1,,,,,,11.6,ECMWF_IFS_HISTORICO,Provisional,Provisional_hasta_reemplazo_SIGA,1,-37.785587,-58.313232,126.0,2026-12-08T22:14:48+00:00
 2026-04-26,11.5,7.3,6.0,9.4,,,,,,,,,,,,,,,,,,,,,7.4,SIGA_INTA_BALCARCE,Observado,Observado_estacion_TMEDIA_derivada,,,,,2026-12-06T18:47:56+00:00
 2026-04-27,14.1,8.3,1.0,10.803,,,,,,,,,,,,,,,,,,,,,8.803,SIGA_INTA_BALCARCE,Observado,Observado_estacion,,,,,2026-12-06T18:47:56+00:00
 2026-04-28,18.5,4.2,0.25,10.101,,,,,,,,,,,,,,,,,,,,,8.101,SIGA_INTA_BALCARCE,Observado,Observado_estacion,,,,,2026-12-06T18:47:56+00:00
@@ -170,9 +170,9 @@ Fecha,TMAX,TMIN,Prec,TMEDIA,TMAX_Media_Ens,TMIN_Media_Ens,TMEDIA_Media_Ens,Prec_
 2026-06-18,12.4,4.9,11.0,7.747,,,,,,,,,,,,,,,,,,,,,5.747,SIGA_INTA_BALCARCE,Observado,Observado_estacion,,,,,2026-12-06T18:47:56+00:00
 2026-06-19,14.3,4.7,0.0,8.764,,,,,,,,,,,,,,,,,,,,,6.763999999999999,SIGA_INTA_BALCARCE,Observado,Observado_estacion,,,,,2026-12-06T18:47:56+00:00
 2026-06-20,14.1,2.6,0.0,7.369,,,,,,,,,,,,,,,,,,,,,5.369,SIGA_INTA_BALCARCE,Observado,Observado_estacion,,,,,2026-12-06T18:47:56+00:00
-2026-06-21,15.3,3.5,0.0,7.8,,,,,,15.3,,,3.5,,,7.8,,,0.0,,,,,,5.8,ECMWF_IFS_HISTORICO,Provisional,Provisional_hasta_reemplazo_SIGA,1,-37.785587,-58.313232,126.0,2026-12-08T00:10:23+00:00
-2026-06-22,10.0,2.7,0.3,5.5,,,,,,10.0,,,2.7,,,5.5,,,0.3,,,,,,3.5,ECMWF_IFS_HISTORICO,Provisional,Provisional_hasta_reemplazo_SIGA,1,-37.785587,-58.313232,126.0,2026-12-08T00:10:23+00:00
-2026-06-23,10.0,3.4,0.8,5.8,,,,,,10.0,,,3.4,,,5.8,,,0.8,,,,,,3.8,ECMWF_IFS_HISTORICO,Provisional,Provisional_hasta_reemplazo_SIGA,1,-37.785587,-58.313232,126.0,2026-12-08T00:10:23+00:00
+2026-06-21,15.3,3.5,0.0,7.8,,,,,,15.3,,,3.5,,,7.8,,,0.0,,,,,,5.8,ECMWF_IFS_HISTORICO,Provisional,Provisional_hasta_reemplazo_SIGA,1,-37.785587,-58.313232,126.0,2026-12-08T22:14:48+00:00
+2026-06-22,10.0,2.7,0.3,5.5,,,,,,10.0,,,2.7,,,5.5,,,0.3,,,,,,3.5,ECMWF_IFS_HISTORICO,Provisional,Provisional_hasta_reemplazo_SIGA,1,-37.785587,-58.313232,126.0,2026-12-08T22:14:48+00:00
+2026-06-23,10.0,3.4,0.8,5.8,,,,,,10.0,,,3.4,,,5.8,,,0.8,,,,,,3.8,ECMWF_IFS_HISTORICO,Provisional,Provisional_hasta_reemplazo_SIGA,1,-37.785587,-58.313232,126.0,2026-12-08T22:14:48+00:00
 2026-06-24,8.0,1.7,2.25,5.358,,,,,,,,,,,,,,,,,,,,,3.3579999999999997,SIGA_INTA_BALCARCE,Observado,Observado_estacion,,,,,2026-12-06T18:47:56+00:00
 2026-06-25,10.3,2.5,0.25,5.574,,,,,,,,,,,,,,,,,,,,,3.574,SIGA_INTA_BALCARCE,Observado,Observado_estacion,,,,,2026-12-06T18:47:56+00:00
 2026-06-26,11.5,0.9,0.25,5.252,,,,,,,,,,,,,,,,,,,,,3.252,SIGA_INTA_BALCARCE,Observado,Observado_estacion,,,,,2026-12-06T18:47:56+00:00
