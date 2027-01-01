@@ -1,5 +1,5 @@
 {
-  "ejecucion_utc": "2027-01-01T18:22:00+00:00",
+  "ejecucion_utc": "2027-01-01T23:55:19+00:00",
   "sitio": "Balcarce",
   "latitud": -37.7664,
   "longitud": -58.2999,
@@ -17,6 +17,6 @@
   "estadistico_operativo": "P50",
   "inicio_pronostico": "2027-01-01",
   "fin_pronostico": "2027-01-07",
-  "miembros_validos_min": 49,
+  "miembros_validos_min": 48,
   "huecos_finales": []
 }
